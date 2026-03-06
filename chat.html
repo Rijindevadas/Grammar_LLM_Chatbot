@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Grammar AI Chatbot</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f4f4;
+text-align:center;
+}
+
+.chat-box{
+width:500px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+input{
+width:70%;
+padding:10px;
+}
+
+button{
+padding:10px;
+}
+
+.bot{
+background:#eef;
+margin-top:20px;
+padding:10px;
+border-radius:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>Grammar AI Chatbot</h2>
+
+<div class="chat-box">
+
+<form method="post" action="/chat">
+
+<input type="text" name="message" placeholder="Enter your sentence" required>
+
+<button type="submit">Send</button>
+
+</form>
+
+{% if response %}
+<div class="bot">
+<b>Bot:</b>
+<p>{{response}}</p>
+</div>
+{% endif %}
+
+</div>
+
+</body>
+</html>
